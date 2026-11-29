@@ -767,6 +767,27 @@ footer.sticky-bottom {
       }
 
       .author {
+        sup {
+          font-size: 0.72em;
+          font-weight: 800;
+          line-height: 0;
+          margin-left: 0.08em;
+          position: relative;
+          top: -0.18em;
+        }
+
+        .equal-contribution-note {
+          color: var(--global-text-color-light);
+          display: block;
+          font-size: 0.84rem;
+          margin-top: 0.12rem;
+
+          strong {
+            color: var(--global-text-color);
+            font-weight: 800;
+          }
+        }
+
         a {
           border-bottom: 1px dashed var(--global-theme-color);
 

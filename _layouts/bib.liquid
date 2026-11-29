@@ -146,6 +146,9 @@
         >
         </i>
       {% endif %}
+      {% if entry.equal_contribution %}
+        <span class="equal-contribution-note"><strong>*</strong> Equal contribution</span>
+      {% endif %}
     </div>
 
     <!-- Journal/Book title and date -->
@@ -368,7 +371,7 @@
       <div class="bibtex hidden">
         {% highlight bibtex %}
         {{- entry.bibtex | hideCustomBibtex -}}
-        {% endhighlight %}
+      {% endhighlight %}
       </div>
     {% endif %}
 
