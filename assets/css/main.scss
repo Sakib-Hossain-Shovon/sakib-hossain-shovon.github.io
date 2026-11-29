@@ -120,6 +120,9 @@ $max-content-width: {{ site.max_width }};
   .honors-service-list { margin: .65rem 0 0; padding-left: 1.4rem; }
   .honors-service-list li { line-height: 1.65; padding: .25rem 0; }
   .honors-service-list li::marker { color: var(--global-theme-color); }
+  .honors-service-action { align-items: center; background: var(--global-theme-color); border-radius: .3rem; color: var(--global-hover-text-color); display: inline-flex; font-size: .78rem; font-weight: 700; gap: .35rem; margin-left: .55rem; padding: .28rem .58rem; text-decoration: none; vertical-align: middle; }
+  .honors-service-action:hover { color: #fff; filter: brightness(.85); text-decoration: none; }
+  .honors-service-action:focus-visible { outline: 2px solid var(--global-text-color); outline-offset: 3px; }
 
   .research-card, .interest-card { background: var(--global-card-bg-color); border: 1px solid var(--global-divider-color); border-radius: 1rem; height: 100%; overflow: hidden; transition: box-shadow .25s ease, transform .25s ease; }
   .research-card:hover, .interest-card:hover { box-shadow: 0 16px 35px rgba(15, 37, 64, .12); transform: translateY(-4px); }
