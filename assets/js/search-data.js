@@ -87,6 +87,11 @@ ninja.data = [{
           description: "An AI project for automatic Bangla vehicle number plate recognition in intelligent toll collection infrastructure.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/bangla-number-plate-recognition/";
+            },},{id: "projects-orthogonal-polynomial-approximation-for-matrix-log-normalization-in-global-covariance-pooling",
+          title: 'Orthogonal Polynomial Approximation for Matrix Log Normalization in Global Covariance Pooling',
+          description: "Orthogonal polynomial approximations for efficient matrix logarithm normalization in global covariance pooling.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/orthogonal-polynomial-matrix-log-normalization/";
             },},{id: "projects-sdm-manufacturing-foundation-model-project",
           title: 'SDM Manufacturing Foundation Model Project',
           description: "An ongoing, large-scale manufacturing foundation model initiative involving leading Korean research institutions.",
