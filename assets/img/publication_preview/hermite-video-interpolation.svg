@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">Cubic Hermite video interpolation visualization</title>
+  <desc id="desc">A curved motion trajectory links objects across two video frames with an interpolated frame in between.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#112d49"/><stop offset="1" stop-color="#1c5c80"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g fill="#183f5e" stroke="#8fc4d8" stroke-width="3">
+    <rect x="80" y="105" width="175" height="240" rx="16"/>
+    <rect x="545" y="105" width="175" height="240" rx="16"/>
+  </g>
+  <g fill="none" stroke="#9dd4df" stroke-opacity=".3" stroke-width="2">
+    <path d="M110 145h115M110 185h115M110 225h115M110 265h115M110 305h115M575 145h115M575 185h115M575 225h115M575 265h115M575 305h115"/>
+  </g>
+  <circle cx="168" cy="272" r="32" fill="#6eafcb"/>
+  <circle cx="632" cy="168" r="32" fill="#bde9df"/>
+  <path d="M168 272C280 38 451 402 632 168" fill="none" stroke="#e4f7ed" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#c8ebec" stroke="#2c6e90" stroke-width="5">
+    <circle cx="323" cy="191" r="16"/><circle cx="482" cy="257" r="16"/>
+  </g>
+  <path d="M300 160l52 58M459 278l48-47" fill="none" stroke="#9dd4df" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+</svg>

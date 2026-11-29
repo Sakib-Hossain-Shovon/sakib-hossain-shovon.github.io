@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">Target-consistent action guidance visualization</title>
+  <desc id="desc">Guided trajectories converge on a target state from a current state.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#112d49"/><stop offset="1" stop-color="#1c5c80"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g fill="none" stroke="#8fc5d8" stroke-opacity=".3" stroke-width="3">
+    <path d="M100 85h600M100 150h600M100 215h600M100 280h600M100 345h600"/>
+    <path d="M120 70v300M260 70v300M400 70v300M540 70v300M680 70v300"/>
+  </g>
+  <rect x="105" y="155" width="125" height="125" rx="22" fill="#317399" stroke="#a6d8e5" stroke-width="4"/>
+  <rect x="565" y="155" width="125" height="125" rx="22" fill="#7fc4c8" stroke="#e0f7ef" stroke-width="4"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M238 198C350 98 455 103 555 197" stroke="#c7e9ed" stroke-width="7"/>
+    <path d="M238 217h317" stroke="#e5f8ef" stroke-width="10"/>
+    <path d="M238 238c112 98 217 93 317 0" stroke="#75b7d2" stroke-width="7"/>
+  </g>
+  <path d="M535 197l20 20-20 20" fill="none" stroke="#e5f8ef" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="400" cy="217" r="21" fill="#e5f8ef" stroke="#5c9dbd" stroke-width="5"/>
+</svg>

@@ -87,6 +87,16 @@ ninja.data = [{
           description: "An AI project for automatic Bangla vehicle number plate recognition in intelligent toll collection infrastructure.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/bangla-number-plate-recognition/";
+            },},{id: "projects-non-linear-motion-from-two-frames-cubic-hermite-trajectories-for-video-frame-interpolation",
+          title: 'Non-Linear Motion from Two Frames: Cubic Hermite Trajectories for Video Frame Interpolation',
+          description: "Continuous cubic Hermite trajectories for video frame interpolation.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/cubic-hermite-video-interpolation/";
+            },},{id: "projects-i-splineflow-learning-monotone-spline-stochastic-interpolant-schedulers-for-few-step-generation",
+          title: 'I-SplineFlow: Learning Monotone Spline Stochastic Interpolant Schedulers for Few-Step Generation',
+          description: "Monotone I-spline schedulers for few-step diffusion and flow generation.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/isplineflow/";
             },},{id: "projects-orthogonal-polynomial-approximation-for-matrix-log-normalization-in-global-covariance-pooling",
           title: 'Orthogonal Polynomial Approximation for Matrix Log Normalization in Global Covariance Pooling',
           description: "Orthogonal polynomial approximations for efficient matrix logarithm normalization in global covariance pooling.",
@@ -97,6 +107,21 @@ ninja.data = [{
           description: "An ongoing, large-scale manufacturing foundation model initiative involving leading Korean research institutions.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/sdm-manufacturing-foundation-model/";
+            },},{id: "projects-spectra-source-preserving-editing-with-cross-scale-transform-and-representation-adaptation",
+          title: 'SPECTRA: Source-Preserving Editing with Cross-Scale Transform and Representation Adaptation',
+          description: "Source-preserving text-guided image editing across transform scales and directions.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/spectra/";
+            },},{id: "projects-target-consistent-action-guidance-via-semi-unbalanced-optimal-transport-for-drifting-world-models",
+          title: 'Target-Consistent Action Guidance via Semi-Unbalanced Optimal Transport for Drifting World Models',
+          description: "Target-consistent action guidance for drifting world models.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/target-consistent-action-guidance/";
+            },},{id: "projects-from-image-to-language-a-critical-analysis-of-visual-question-answering-approaches-challenges-and-opportunities",
+          title: 'From Image to Language: A Critical Analysis of Visual Question Answering Approaches, Challenges,...',
+          description: "A review of visual question answering approaches and challenges.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/visual-question-answering-review/";
             },},{
         id: 'social-email',
         title: 'email',

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">I-SplineFlow scheduler visualization</title>
+  <desc id="desc">Smooth monotone spline curves rise across a sampling schedule.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#112d49"/><stop offset="1" stop-color="#1c5c80"/></linearGradient>
+    <linearGradient id="curve" x2="1" y2="0"><stop stop-color="#68afce"/><stop offset="1" stop-color="#dcf6ed"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g fill="none" stroke="#b4d9e7" stroke-opacity=".17" stroke-width="2">
+    <path d="M100 60v310h610M100 300h610M100 230h610M100 160h610M220 60v310M340 60v310M460 60v310M580 60v310"/>
+  </g>
+  <path d="M100 348C180 345 192 310 260 305S350 248 405 240 480 154 550 148 630 88 710 78" fill="none" stroke="url(#curve)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M100 355C205 345 260 332 340 278S445 218 510 190 625 120 710 96" fill="none" stroke="#6aa9c9" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#e9f8f4" stroke="#6aa9c9" stroke-width="4">
+    <circle cx="100" cy="348" r="9"/><circle cx="260" cy="305" r="9"/><circle cx="405" cy="240" r="9"/><circle cx="550" cy="148" r="9"/><circle cx="710" cy="78" r="9"/>
+  </g>
+</svg>
