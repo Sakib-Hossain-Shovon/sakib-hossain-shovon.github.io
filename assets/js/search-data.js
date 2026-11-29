@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-gallery",
           title: "Gallery",
-          description: "Research moments, visual work, and media highlights.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/gallery/";
@@ -141,7 +141,7 @@ ninja.data = [{
         title: 'LinkedIn',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.linkedin.com/in/md-sakib-hossain-shovon-601738178", "_blank");
+          window.open("https://www.linkedin.com/in/sakib-hossain-601738178", "_blank");
         },
       },{
         id: 'social-scholar',
