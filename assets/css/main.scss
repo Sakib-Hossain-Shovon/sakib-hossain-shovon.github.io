@@ -141,8 +141,7 @@ $max-content-width: {{ site.max_width }};
   .home-publications .publications .abbr figure { margin: 0; width: 100%; }
   .home-publications .publications .preview { aspect-ratio: 16 / 9; display: block; height: auto; object-fit: cover; width: 100%; }
   .home-publications .publications .title { font-size: 1.08rem; font-style: italic; font-weight: 700; line-height: 1.45; }
-  .home-publications .publications .author + .periodical { color: var(--global-theme-color); font-weight: 700; }
-  .home-publications .publications .home-publication-venue { color: var(--global-theme-color); font-style: normal; font-weight: 700; margin-top: .3rem; }
+  .home-publications .publications .home-publication-acceptance { color: var(--global-theme-color); font-style: normal; font-weight: 700; margin-top: .3rem; }
   .home-publications .publications .links { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .7rem; }
   .home-publications .publication-action { background: var(--global-theme-color); border-radius: .3rem; color: var(--global-hover-text-color); display: inline-flex; font-size: .88rem; font-weight: 700; padding: .55rem .85rem; text-decoration: none; }
   .home-publications .publication-action.paper { background: #176b84; color: #fff; }

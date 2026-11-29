@@ -178,14 +178,12 @@
     {% endif %}
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
-    {% if page.layout == 'research_home' and entry.short_venue %}
-      <div class="periodical home-publication-venue">{{ entry.short_venue | escape }}</div>
-    {% else %}
+    {% unless page.layout == 'research_home' %}
       <div class="periodical">
         {{ periodical | strip }}
       </div>
-    {% endif %}
-    <div class="periodical">
+    {% endunless %}
+    <div class="periodical{% if page.layout == 'research_home' %} home-publication-acceptance{% endif %}">
       {{ entry.note | strip }}
     </div>
 
