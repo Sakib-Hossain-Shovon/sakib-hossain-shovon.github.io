@@ -18,38 +18,10 @@ layout: default
         </div>
       </div>
       <div class="col-lg-4 order-1 order-lg-2 text-center">
-        <div id="intro-media" class="carousel slide intro-media" data-ride="carousel" data-interval="5000" aria-label="Research introduction gallery">
-          <div class="carousel-inner">
-            <div class="carousel-item active">
-              <div class="intro-media-frame">
-                {% include figure.liquid loading="eager" path="assets/img/sakib_githubio.jpg" class="hero-photo" sizes="300px" alt="Portrait of Sakib Hossain" cache_bust=true %}
-              </div>
-              <div class="intro-media-caption">Researcher · builder · mentor</div>
-            </div>
-            <div class="carousel-item">
-              <div class="intro-media-frame">
-                {% include figure.liquid loading="lazy" path="assets/img/research-generative.svg" class="hero-photo intro-illustration" sizes="300px" alt="Generative AI research illustration" %}
-              </div>
-              <div class="intro-media-caption">Generative and visual AI</div>
-            </div>
-            <div class="carousel-item">
-              <div class="intro-media-frame">
-                {% include figure.liquid loading="lazy" path="assets/img/research-3d.svg" class="hero-photo intro-illustration" sizes="300px" alt="3D vision research illustration" %}
-              </div>
-              <div class="intro-media-caption">3D vision and world models</div>
-            </div>
+        <div class="intro-media">
+          <div class="intro-media-frame">
+            {% include figure.liquid loading="eager" path="assets/img/sakib_githubio.jpg" class="hero-photo" sizes="300px" alt="Portrait of Sakib Hossain" cache_bust=true %}
           </div>
-          <ol class="carousel-indicators intro-indicators">
-            <li data-target="#intro-media" data-slide-to="0" class="active"></li>
-            <li data-target="#intro-media" data-slide-to="1"></li>
-            <li data-target="#intro-media" data-slide-to="2"></li>
-          </ol>
-          <a class="carousel-control-prev intro-control" href="#intro-media" role="button" data-slide="prev" aria-label="Previous introduction slide">
-            <span class="fa-solid fa-chevron-left" aria-hidden="true"></span>
-          </a>
-          <a class="carousel-control-next intro-control" href="#intro-media" role="button" data-slide="next" aria-label="Next introduction slide">
-            <span class="fa-solid fa-chevron-right" aria-hidden="true"></span>
-          </a>
         </div>
       </div>
     </div>
@@ -64,11 +36,6 @@ layout: default
             I am an <strong>M.S. student in Artificial Intelligence at KAIST</strong> and a researcher at the
             <strong>Statistical Artificial Intelligence Lab (SAIL)</strong>, Kim Jaechul Graduate School of AI, South Korea, advised by
             <a href="https://sail.kaist.ac.kr/en/members/jaesik">Professor Jaesik Choi</a>.
-          </p>
-          <p>
-            Before joining KAIST, I received my B.Sc. in Computer Science and Engineering from
-            <strong>American International University-Bangladesh (AIUB)</strong>. My research experience has also included work with
-            <strong>The University of Queensland, Australia</strong> and <strong>Qatar University, Qatar</strong>.
           </p>
           <p>
             I am also the <strong>Co-Founder &amp; CEO of <a href="https://neurontree.ai/founders-sakib/">NeuronTreeAI</a></strong
@@ -98,7 +65,7 @@ layout: default
     <div class="d-flex justify-content-between align-items-end">
       <div>
         <div class="eyebrow">Research works</div>
-        <h2 class="section-heading">Selected publications</h2>
+        <h2 class="section-heading">Recent publications</h2>
       </div>
       <a href="{{ '/publications/' | relative_url }}">All publications <i class="fa-solid fa-arrow-right"></i></a>
     </div>
@@ -131,6 +98,15 @@ layout: default
     <a class="hero-button" href="{{ '/projects/' | relative_url }}">View all projects <i class="fa-solid fa-arrow-right"></i></a>
   </section>
 
+  <section class="home-section honors-service" aria-labelledby="honors-service-heading">
+    <h2 id="honors-service-heading" class="eyebrow academic-timeline-heading">Honors &amp; Service</h2>
+    <ul class="honors-service-list">
+      <li><strong>KAIST Scholarship Recipient</strong> — full tuition and RA stipend for the full M.S. degree.</li>
+      <li><strong>Academic Reviewer</strong> — CVPR 2027.</li>
+      <li><strong>Academic Reviewer</strong> — AISTATS 2027.</li>
+    </ul>
+  </section>
+
   <section class="home-section research-interests">
     <div class="eyebrow">Research at a glance</div>
     <h2 class="section-heading">Core interests</h2>
@@ -150,14 +126,6 @@ layout: default
       <div class="interest-card">
         <h3>Explainable AI</h3>
         <p>Mechanistic interpretability, neuron polysemanticity, representation analysis, and concept disentanglement.</p>
-      </div>
-      <div class="interest-card">
-        <h3>Inference Optimization</h3>
-        <p>Efficient inference, few-step generation, model acceleration, and test-time optimization.</p>
-      </div>
-      <div class="interest-card">
-        <h3>Multimodal Foundation Models</h3>
-        <p>Vision-language models, multimodal reasoning, cross-modal representations, and foundation model adaptation.</p>
       </div>
     </div>
   </section>

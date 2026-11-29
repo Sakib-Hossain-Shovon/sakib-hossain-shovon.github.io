@@ -18,9 +18,6 @@
               {{- entry.institution | escape -}}
               {%- if entry.institution_url %}</a>{% endif %}
             </h3>
-            {% if entry.location -%}
-              <span>{{ entry.location | escape }}</span>
-            {%- endif %}
           </div>
           {% if entry.role %}
             <p class="academic-timeline-role">{{ entry.role | escape }}</p>
@@ -39,7 +36,13 @@
           {% if entry.topics %}
             <ul class="academic-timeline-topics">
               {% for topic in entry.topics %}
-                <li>{{ topic | escape }}</li>
+                <li>
+                  {% if topic.url -%}
+                    <a href="{{ topic.url }}">{{ topic.name | escape }}</a>
+                  {%- else -%}
+                    {{- topic | escape -}}
+                  {%- endif %}
+                </li>
               {% endfor %}
             </ul>
           {% endif %}
@@ -49,8 +52,15 @@
             </p>
           {% endif %}
         </div>
-        {% if entry.dates %}
-          <p class="academic-timeline-dates">{{ entry.dates | escape }}</p>
+        {% if entry.location or entry.dates %}
+          <div class="academic-timeline-meta">
+            {% if entry.location %}
+              <p class="academic-timeline-location">{{ entry.location | escape }}</p>
+            {% endif %}
+            {% if entry.dates %}
+              <p class="academic-timeline-dates">{{ entry.dates | escape }}</p>
+            {% endif %}
+          </div>
         {% endif %}
       </li>
     {% endfor %}

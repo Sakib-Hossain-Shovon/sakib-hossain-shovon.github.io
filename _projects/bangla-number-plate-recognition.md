@@ -2,7 +2,7 @@
 layout: page
 title: Automatic Bangla Number Plate Recognition for Smart Toll Collection
 description: An AI project for automatic Bangla vehicle number plate recognition in intelligent toll collection infrastructure.
-img: assets/img/research-3d.svg
+img: assets/img/bangla-plate-recognition.svg
 importance: 2
 category: research
 featured: true

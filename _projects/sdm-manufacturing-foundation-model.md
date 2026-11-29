@@ -2,7 +2,7 @@
 layout: page
 title: SDM Manufacturing Foundation Model Project
 description: An ongoing, large-scale manufacturing foundation model initiative involving leading Korean research institutions.
-img: assets/img/research-generative.svg
+img: assets/img/manufacturing-foundation-model.svg
 importance: 1
 category: research
 featured: true

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">Vehicle plate recognition illustration</title>
+  <desc id="desc">A car passing a toll camera with its number plate highlighted.</desc>
+  <defs>
+    <linearGradient id="background" x2="0" y2="1">
+      <stop stop-color="#122d46"/>
+      <stop offset="1" stop-color="#245777"/>
+    </linearGradient>
+    <linearGradient id="car" x2="0" y2="1">
+      <stop stop-color="#dce8ef"/>
+      <stop offset="1" stop-color="#90acc1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#background)"/>
+  <path d="M0 350h800v100H0z" fill="#10263b"/>
+  <path d="M0 349h800M150 450l48-100m450 100-48-100" fill="none" stroke="#62849c" stroke-width="3" opacity=".65"/>
+  <path d="M112 65h576v18H112zM134 82v175m532-175v175" fill="none" stroke="#b0c9d8" stroke-width="13" stroke-linecap="round"/>
+  <rect x="595" y="92" width="48" height="34" rx="6" fill="#dce8ef"/>
+  <circle cx="619" cy="109" r="10" fill="#477c9f"/>
+  <path d="M605 132c-31 28-59 71-61 119" fill="none" stroke="#86cbe3" stroke-width="3" stroke-dasharray="7 7"/>
+  <g fill="url(#car)" stroke="#668ba3" stroke-width="3">
+    <path d="m177 242 49-82c10-17 28-27 47-27h254c19 0 37 10 47 27l49 82 35 27v70H142v-70z"/>
+    <path d="m248 172-32 67h368l-32-67z" fill="#4b7692"/>
+  </g>
+  <path d="M145 292h510v40H145z" fill="#759ab1"/>
+  <path d="M243 176h314M400 176v62" stroke="#a8cadb" stroke-width="3"/>
+  <rect x="345" y="286" width="110" height="37" rx="5" fill="#f5f7f8" stroke="#4e7896" stroke-width="3"/>
+  <path d="M360 303h80" stroke="#6d899d" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#fbdfac"><rect x="167" y="271" width="76" height="25" rx="8"/><rect x="557" y="271" width="76" height="25" rx="8"/></g>
+  <g fill="none" stroke="#8ccee2" stroke-width="3"><path d="M329 279v-10h142v10M329 330v10h142v-10M329 269h-10v71h10M471 269h10v71h-10"/></g>
+  <g fill="#122d46"><circle cx="211" cy="339" r="25"/><circle cx="589" cy="339" r="25"/></g>
+  <g fill="#759ab1"><circle cx="211" cy="339" r="11"/><circle cx="589" cy="339" r="11"/></g>
+</svg>

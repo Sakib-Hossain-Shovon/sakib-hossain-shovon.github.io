@@ -17,22 +17,29 @@ research_experience:
   - institution: Google Research
     institution_url: https://research.google/
     location: Washington, USA
-    dates: Nov 1 – Present
+    role: Research Collaboration
+    dates: Nov 2025 – Present
     logo: google.png
     advisor:
       name: Yale Song
       url: https://research.google/people/yalesong/
+    topics:
+      - "Beyond Controller Response: Mechanistic Analysis of Visual World Models for Adaptive Action Correction"
   - institution: Statistical Artificial Intelligence Lab (SAIL), KAIST
     location: Daejeon, South Korea
     role: Graduate Researcher
-    dates: 2025 – Present
+    dates: March 2025 – Present
     logo: sail.png
     advisor: *jaesik_choi
     thesis: "SPECTRA: Source-Preserving Editing with Cross-Scale Transform and Representation Adaptation"
+    project:
+      name: SDM Manufacturing Foundation Model Project
+      url: /projects/sdm-manufacturing-foundation-model/
   - institution: KAIST Visual AI Group
     institution_url: https://visualai.kaist.ac.kr/
     location: Daejeon, South Korea
-    dates: May – Present
+    role: Research Collaboration
+    dates: May 2025 – Present
     logo: kaist.png
     advisor:
       name: Prof. Minhyuk Sung
@@ -43,7 +50,8 @@ research_experience:
   - institution: University of Cambridge
     institution_url: https://www.cam.ac.uk/
     location: Cambridge, United Kingdom
-    dates: May – Present
+    role: Research Collaboration
+    dates: May 2025 – Present
     logo: cambridge.png
     advisor:
       name: Prof. Pietro Liò
@@ -54,11 +62,19 @@ research_experience:
     institution_url: https://www.uq.edu.au/
     location: Brisbane, Australia
     role: Remote Researcher
-    dates: 2024 – Present
+    dates: May 2024 – Present
     logo: uq.png
     advisor:
       name: Dr. Mohammad Ali Moni
       url: https://about.uq.edu.au/experts/32270
-    project:
-      name: SDM Manufacturing Foundation Model Project
-      url: /projects/sdm-manufacturing-foundation-model/
+    topics:
+      - name: Decentralized LoRA augmented transformer with multi-scale feature learning for secured eye diagnosis
+        url: https://www.sciencedirect.com/science/article/pii/S095070512600674X
+  - institution: American International University-Bangladesh (AIUB)
+    location: Dhaka, Bangladesh
+    role: Lead Researcher
+    dates: Jun 2022 – Apr 2024
+    logo: aiub.svg
+    advisor:
+      name: Dr. Firoz Mridha
+      url: https://aiub.edu/faculty-list/faculty-profile?q=firoz.mridha
