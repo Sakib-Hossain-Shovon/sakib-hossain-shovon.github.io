@@ -144,7 +144,7 @@ $max-content-width: {{ site.max_width }};
   .home-publications .publications ol.bibliography > li > .row > .abbr,
   .home-publications .publications ol.bibliography > li > .row > [id] { flex: none; max-width: none; padding: 0; width: 100%; }
   .home-publications .publications .abbr figure { margin: 0; width: 100%; }
-  .home-publications .publications .preview { aspect-ratio: 16 / 9; display: block; height: auto; object-fit: cover; width: 100%; }
+  .home-publications .publications .preview { aspect-ratio: 16 / 9; background: #fff; display: block; height: auto; object-fit: contain; object-position: center; width: 100%; }
   .home-publications .publications .title { font-size: 1.08rem; font-style: italic; font-weight: 700; line-height: 1.45; }
   .home-publications .publications .home-publication-status { color: var(--global-theme-color); font-style: normal; font-weight: 700; margin-top: .3rem; }
   .home-publications .publications .links { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .7rem; }
