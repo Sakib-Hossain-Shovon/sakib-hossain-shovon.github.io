@@ -1,0 +1,31 @@
+<section class="home-section academic-timeline" aria-labelledby="{{ include.id }}">
+  <h2 id="{{ include.id }}" class="eyebrow academic-timeline-heading">{{ include.title }}</h2>
+  <ul class="academic-timeline-list" role="list">
+    {% for entry in include.entries %}
+      <li class="academic-timeline-row">
+        <img class="academic-timeline-logo" src="{{ entry.logo | prepend: '/assets/img/institutions/' | relative_url }}" alt="" width="84" height="84" loading="lazy">
+        <div class="academic-timeline-copy">
+          <div class="academic-timeline-institution">
+            <h3>{{ entry.institution | escape }}</h3>
+            <span>{{ entry.location | escape }}</span>
+          </div>
+          <p class="academic-timeline-role">{{ entry.role | escape }}</p>
+          {% if entry.advisor %}
+            <p class="academic-timeline-detail">Advisor: <a href="{{ entry.advisor.url }}">{{ entry.advisor.name | escape }}</a></p>
+          {% endif %}
+          {% if entry.research %}
+            <p class="academic-timeline-detail">{{ entry.research | escape }}</p>
+          {% endif %}
+          {% if entry.project %}
+            <p class="academic-timeline-detail">
+              KAIST collaboration: <a href="{{ entry.project.url | relative_url }}">{{ entry.project.name | escape }}</a>
+            </p>
+          {% endif %}
+        </div>
+        {% if entry.dates %}
+          <p class="academic-timeline-dates">{{ entry.dates | escape }}</p>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+</section>

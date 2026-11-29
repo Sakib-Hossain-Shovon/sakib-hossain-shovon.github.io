@@ -91,6 +91,9 @@ layout: default
     </div>
   </section>
 
+  {% include academic_timeline.liquid id="education" title="Education" entries=site.data.home_academic.education %}
+  {% include academic_timeline.liquid id="research-experience" title="Research Experience" entries=site.data.home_academic.research_experience %}
+
   <section class="home-section home-publications">
     <div class="d-flex justify-content-between align-items-end">
       <div>

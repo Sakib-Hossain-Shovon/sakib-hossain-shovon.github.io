@@ -1,0 +1,37 @@
+education:
+  - institution: KAIST
+    location: South Korea
+    role: M.S. in Artificial Intelligence
+    dates: 2025 – Present
+    logo: kaist.png
+    advisor: &jaesik_choi
+      name: Prof. Jaesik Choi
+      url: https://sail.kaist.ac.kr/en/members/jaesik
+  - institution: American International University-Bangladesh (AIUB)
+    location: Bangladesh
+    role: B.Sc. in Computer Science and Engineering
+    logo: aiub.svg
+
+research_experience:
+  - institution: Statistical Artificial Intelligence Lab (SAIL), KAIST
+    location: South Korea
+    role: Graduate Researcher
+    dates: 2025 – Present
+    logo: sail.png
+    advisor: *jaesik_choi
+    research: Generative AI, visual intelligence, interpretability, and foundation models.
+    project:
+      name: SDM Manufacturing Foundation Model Project
+      url: /projects/sdm-manufacturing-foundation-model/
+  - institution: The University of Queensland
+    location: Australia
+    role: Researcher / Research Collaborator
+    dates: 2024 – Present
+    logo: uq.png
+    research: Research collaborations in artificial intelligence and machine learning.
+  - institution: Qatar University
+    location: Qatar
+    role: Research Assistant / Research Collaborator
+    dates: '2024'
+    logo: qatar.png
+    research: Contributed to research projects in artificial intelligence and machine learning.

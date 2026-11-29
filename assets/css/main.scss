@@ -54,6 +54,71 @@ $max-content-width: {{ site.max_width }};
   .section-heading { color: var(--global-text-color); font-size: clamp(1.65rem, 4vw, 2.3rem); font-weight: 700; letter-spacing: -.035em; margin-bottom: .35rem; }
   .section-lead { color: var(--global-text-color-light); margin-bottom: 1.6rem; max-width: 42rem; }
   .home-section { border-top: 1px solid var(--global-divider-color); padding: 3.8rem 0; }
+  .home-section.academic-timeline {
+    --timeline-secondary-color: color-mix(in srgb, var(--global-text-color-light) 72%, var(--global-text-color));
+    border-top: 0;
+    padding: 1.75rem 0;
+  }
+  .academic-timeline-heading {
+    align-items: center;
+    display: flex;
+    font-size: .9rem;
+    gap: .9rem;
+    margin: 0 0 .5rem;
+
+    &::after { background: var(--global-divider-color); content: ''; flex: 1; height: 1px; }
+  }
+  .academic-timeline-list { list-style: none; margin: 0; padding: 0; }
+  .academic-timeline-row {
+    --institution-logo-size: 5.25rem;
+    align-items: start;
+    display: grid;
+    gap: .25rem 1.15rem;
+    grid-template-columns: var(--institution-logo-size) minmax(0, 1fr) auto;
+    padding: .9rem 0;
+
+    & + .academic-timeline-row { border-top: 1px solid var(--global-divider-color); }
+    &:last-child { padding-bottom: 0; }
+  }
+  .academic-timeline-logo {
+    aspect-ratio: 1;
+    background: #fff;
+    border: 1px solid var(--global-divider-color);
+    border-radius: .7rem;
+    box-sizing: border-box;
+    height: auto;
+    object-fit: contain;
+    padding: .4rem;
+    width: 100%;
+  }
+  .academic-timeline-institution {
+    align-items: baseline;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 .65rem;
+
+    h3 { font-size: 1.1rem; font-weight: 700; line-height: 1.4; margin: 0; }
+    span { color: var(--timeline-secondary-color); font-size: .9rem; }
+  }
+  .academic-timeline-role { margin: .2rem 0 0; }
+  .academic-timeline-detail, .academic-timeline-dates { color: var(--timeline-secondary-color); font-size: .9rem; }
+  .academic-timeline-detail {
+    margin: .2rem 0 0;
+
+    a { text-decoration: underline; text-underline-offset: .15em; }
+  }
+  .academic-timeline-dates { margin: .1rem 0 0; text-align: right; white-space: nowrap; }
+
+  @media (max-width: 575.98px) {
+    .academic-timeline-row {
+      --institution-logo-size: 4.5rem;
+      gap: .35rem .75rem;
+      grid-template-columns: var(--institution-logo-size) minmax(0, 1fr);
+    }
+    .academic-timeline-logo { grid-row: 1 / span 2; }
+    .academic-timeline-dates { grid-column: 2; white-space: normal; }
+  }
+
   .research-card, .interest-card { background: var(--global-card-bg-color); border: 1px solid var(--global-divider-color); border-radius: 1rem; height: 100%; overflow: hidden; transition: box-shadow .25s ease, transform .25s ease; }
   .research-card:hover, .interest-card:hover { box-shadow: 0 16px 35px rgba(15, 37, 64, .12); transform: translateY(-4px); }
   .research-card img { aspect-ratio: 16 / 9; object-fit: cover; width: 100%; }
