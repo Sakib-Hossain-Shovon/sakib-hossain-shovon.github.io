@@ -7,4 +7,4 @@ nav: true
 nav_order: 4
 ---
 
-{% include news.liquid %}
+<p class="news-coming-soon">Will be updated soon...</p>

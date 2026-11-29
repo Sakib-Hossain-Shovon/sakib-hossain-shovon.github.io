@@ -26,7 +26,7 @@ research_experience:
   - institution: Statistical Artificial Intelligence Lab (SAIL), KAIST
     location: Seongnam, South Korea
     role: Graduate Researcher
-    dates: March 2025 – Present
+    dates: Mar 2025 – Present
     logo: sail.png
     advisor: *jaesik_choi
   - institution: KAIST Visual AI Group

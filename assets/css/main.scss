@@ -190,6 +190,8 @@ $max-content-width: {{ site.max_width }};
 .gallery-page .hero-button.primary { background: var(--global-theme-color); color: var(--global-hover-text-color); text-decoration: none; transform: translateY(-2px); }
 
 .gallery-page { padding: 1rem 0 3rem; }
+.gallery-blank-photo { aspect-ratio: 16 / 9; background: color-mix(in srgb, var(--global-theme-color) 3%, var(--global-card-bg-color)); border: 1px solid var(--global-divider-color); border-radius: 1rem; margin: 1.5rem auto 0; max-width: 58rem; }
+.news-coming-soon { color: var(--global-text-color-light); font-size: 1.02rem; margin: 2rem 0; }
 .gallery-intro { margin: 2.5rem 0 2.25rem; max-width: 42rem; }
 .gallery-intro .eyebrow { color: var(--global-theme-color); font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .gallery-intro h2 { font-size: clamp(2rem, 5vw, 3.25rem); font-weight: 700; letter-spacing: -.045em; }
