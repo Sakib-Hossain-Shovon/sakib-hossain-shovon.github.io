@@ -2,7 +2,7 @@ education:
   - institution: KAIST
     location: Daejeon, South Korea
     role: M.S. in Artificial Intelligence
-    dates: 2025 – Present
+    dates: Mar 2025 – Present
     logo: kaist.png
     advisor: &jaesik_choi
       name: Prof. Jaesik Choi
@@ -10,7 +10,7 @@ education:
   - institution: American International University-Bangladesh (AIUB)
     location: Dhaka, Bangladesh
     role: B.Sc. in Computer Science and Engineering
-    dates: 2019 – 2023
+    dates: Jan 2019 – Mar 2023
     logo: aiub.svg
 
 research_experience:
@@ -24,7 +24,7 @@ research_experience:
       name: Yale Song
       url: https://research.google/people/yalesong/
   - institution: Statistical Artificial Intelligence Lab (SAIL), KAIST
-    location: Seongnam, Korea
+    location: Seongnam, South Korea
     role: Graduate Researcher
     dates: March 2025 – Present
     logo: sail.png
