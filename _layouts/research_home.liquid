@@ -126,27 +126,9 @@ layout: default
   </section>
 
   <section class="home-section home-news">
-    <div class="d-flex justify-content-between align-items-end">
-      <div>
-        <div class="eyebrow">Recent news</div>
-        <h2 class="section-heading">Updates</h2>
-      </div>
-      <a href="{{ '/news/' | relative_url }}">All news <i class="fa-solid fa-arrow-right"></i></a>
-    </div>
-    <div class="news">
-      <div class="table-responsive">
-        <table class="table table-sm table-borderless">
-          {% assign latest_news = site.news | reverse %}
-          {% for item in latest_news limit: 3 %}
-            <tr>
-              <th scope="row">
-                {% if item.date_display %}{{ item.date_display }}{% else %}{{ item.date | date: '%b %Y' }}{% endif %}
-              </th>
-              <td>{{ item.content | remove: '<p>' | remove: '</p>' | emojify }}</td>
-            </tr>
-          {% endfor %}
-        </table>
-      </div>
+    <div>
+      <div class="eyebrow">Recent news</div>
+      <h2 class="section-heading">Updates</h2>
     </div>
   </section>
 </div>
