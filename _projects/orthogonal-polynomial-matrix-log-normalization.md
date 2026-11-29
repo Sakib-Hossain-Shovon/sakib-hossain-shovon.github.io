@@ -9,10 +9,13 @@ featured: false
 paper: https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01828.pdf
 ---
 
-This research studies matrix logarithm normalization for global covariance pooling using polynomial approximations that avoid eigendecomposition. It compares orthogonal polynomial families and evaluates the approach on visual recognition benchmarks.
-
-**Project materials:** Coming Soon...
-
-**Publication:** British Machine Vision Conference (BMVC), 2026
-
-[Read the published paper](https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01828.pdf)
+<div class="research-home">
+  <section class="project-coming-soon" aria-labelledby="project-coming-soon-title">
+    <div class="eyebrow">BMVC 2026 research project</div>
+    <h2 id="project-coming-soon-title">Coming Soon...</h2>
+    <p>Full project details and supporting materials are being prepared. The published paper is available now.</p>
+    <div class="project-links">
+      <a href="https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01828.pdf" target="_blank" rel="noopener noreferrer">Read the published paper <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+  </section>
+</div>

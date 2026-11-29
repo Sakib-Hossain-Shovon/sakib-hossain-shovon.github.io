@@ -189,11 +189,13 @@
 
     <!-- Links/Buttons -->
     <div class="links">
-      {% if page.layout == 'research_home' and entry.website and entry.pdf %}
-        <a href="{{ entry.website | relative_url }}" class="publication-action project-page"
-          >Project Page{% if entry.key == 'rahman2026orthogonal' %} · Coming Soon...{% endif -%}
-        </a>
-        <a href="{{ entry.pdf }}" class="publication-action paper" target="_blank" rel="noopener noreferrer">Paper</a>
+      {% if page.layout == 'research_home' %}
+        {% if entry.website %}
+          <a href="{{ entry.website | relative_url }}" class="publication-action project-page">Project Page</a>
+        {% endif %}
+        {% if entry.pdf %}
+          <a href="{{ entry.pdf }}" class="publication-action paper" target="_blank" rel="noopener noreferrer">Paper</a>
+        {% endif %}
       {% endif %}
       {% if entry.award %}
         <a class="award btn btn-sm z-depth-0" role="button">
@@ -259,9 +261,7 @@
         {% endif %}
       {% endif %}
       {% if entry.website and page.layout != 'research_home' %}
-        <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button"
-          >Project{% if entry.key == 'rahman2026orthogonal' %} (Coming Soon...){% endif -%}
-        </a>
+        <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Project</a>
       {% endif %}
     </div>
     {% if site.enable_publication_badges %}
