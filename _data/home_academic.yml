@@ -29,9 +29,6 @@ research_experience:
     logo: sail.png
     advisor: *jaesik_choi
     thesis: "SPECTRA: Source-Preserving Editing with Cross-Scale Transform and Representation Adaptation"
-    project:
-      name: SDM Manufacturing Foundation Model Project
-      url: /projects/sdm-manufacturing-foundation-model/
   - institution: KAIST Visual AI Group
     institution_url: https://visualai.kaist.ac.kr/
     location: Daejeon, South Korea
@@ -62,3 +59,6 @@ research_experience:
     advisor:
       name: Dr. Mohammad Ali Moni
       url: https://about.uq.edu.au/experts/32270
+    project:
+      name: SDM Manufacturing Foundation Model Project
+      url: /projects/sdm-manufacturing-foundation-model/
