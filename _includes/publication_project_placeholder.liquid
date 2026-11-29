@@ -1,0 +1,17 @@
+<div class="research-home">
+  <section class="project-coming-soon" aria-labelledby="project-coming-soon-title">
+    <div class="eyebrow">{{ page.publication_status | escape }}</div>
+    <h2 id="project-coming-soon-title">Coming Soon...</h2>
+    <p>
+      Full project details and supporting materials are being prepared.{% if page.paper %} The paper is available now.{% endif %}
+    </p>
+    {% if page.paper %}
+      <div class="project-links">
+        <a href="{{ page.paper }}" target="_blank" rel="noopener noreferrer">
+          {{- page.paper_label | default: 'Read the paper' | escape }}
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+        ></a>
+      </div>
+    {% endif %}
+  </section>
+</div>

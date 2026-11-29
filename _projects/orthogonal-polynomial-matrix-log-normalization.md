@@ -7,15 +7,8 @@ importance: 3
 category: research
 featured: false
 paper: https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01828.pdf
+paper_label: Read the published paper
+publication_status: BMVC 2026 research project
 ---
 
-<div class="research-home">
-  <section class="project-coming-soon" aria-labelledby="project-coming-soon-title">
-    <div class="eyebrow">BMVC 2026 research project</div>
-    <h2 id="project-coming-soon-title">Coming Soon...</h2>
-    <p>Full project details and supporting materials are being prepared. The published paper is available now.</p>
-    <div class="project-links">
-      <a href="https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01828.pdf" target="_blank" rel="noopener noreferrer">Read the published paper <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-    </div>
-  </section>
-</div>
+{% include publication_project_placeholder.liquid %}
