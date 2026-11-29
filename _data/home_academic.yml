@@ -17,7 +17,7 @@ research_experience:
   - institution: Google Research
     institution_url: https://research.google/
     location: Washington, USA
-    role: Research Collaboration
+    role: Research Collaborator
     dates: Nov 2026 – Present
     logo: google.png
     advisor:
@@ -32,7 +32,7 @@ research_experience:
   - institution: KAIST Visual AI Group
     institution_url: https://visualai.kaist.ac.kr/
     location: Daejeon, South Korea
-    role: Research Collaboration
+    role: Research Collaborator
     dates: May 2026 – Present
     logo: kaist.png
     advisor:
@@ -41,7 +41,7 @@ research_experience:
   - institution: University of Cambridge
     institution_url: https://www.cam.ac.uk/
     location: Cambridge, United Kingdom
-    role: Research Collaboration
+    role: Research Collaborator
     dates: May 2026 – Present
     logo: cambridge.png
     advisor:
