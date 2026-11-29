@@ -28,7 +28,7 @@ research_experience:
     dates: 2025 – Present
     logo: sail.png
     advisor: *jaesik_choi
-    thesis: 'SPECTRA: Source-Preserving Editing with Cross-Scale Transform and Representation Adaptation'
+    thesis: "SPECTRA: Source-Preserving Editing with Cross-Scale Transform and Representation Adaptation"
     project:
       name: SDM Manufacturing Foundation Model Project
       url: /projects/sdm-manufacturing-foundation-model/
@@ -41,7 +41,7 @@ research_experience:
       name: Prof. Minhyuk Sung
       url: https://mhsung.github.io/
     topics:
-      - 'I-SplineFlow: Learning Monotone Stochastic Interpolant Schedulers with I-Splines'
+      - "I-SplineFlow: Learning Monotone Stochastic Interpolant Schedulers with I-Splines"
       - Target-Consistent Action Guidance via Semi-Unbalanced Optimal Transport for Drifting World Models
   - institution: University of Cambridge
     institution_url: https://www.cam.ac.uk/
