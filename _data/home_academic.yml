@@ -23,8 +23,6 @@ research_experience:
     advisor:
       name: Yale Song
       url: https://research.google/people/yalesong/
-    topics:
-      - "Beyond Controller Response: Mechanistic Analysis of Visual World Models for Adaptive Action Correction"
   - institution: Statistical Artificial Intelligence Lab (SAIL), KAIST
     location: Daejeon, South Korea
     role: Graduate Researcher
@@ -40,9 +38,6 @@ research_experience:
     advisor:
       name: Prof. Minhyuk Sung
       url: https://mhsung.github.io/
-    topics:
-      - "I-SplineFlow: Learning Monotone Stochastic Interpolant Schedulers with I-Splines"
-      - Target-Consistent Action Guidance via Semi-Unbalanced Optimal Transport for Drifting World Models
   - institution: University of Cambridge
     institution_url: https://www.cam.ac.uk/
     location: Cambridge, United Kingdom
@@ -52,8 +47,6 @@ research_experience:
     advisor:
       name: Prof. Pietro Liò
       url: https://www.cst.cam.ac.uk/people/pl219
-    topics:
-      - Orthogonal Polynomial Approximation for Matrix Log Normalization in Global Covariance Pooling
   - institution: The University of Queensland
     institution_url: https://www.uq.edu.au/
     location: Brisbane, Australia
@@ -63,9 +56,6 @@ research_experience:
     advisor:
       name: Dr. Mohammad Ali Moni
       url: https://about.uq.edu.au/experts/32270
-    topics:
-      - name: Decentralized LoRA augmented transformer with multi-scale feature learning for secured eye diagnosis
-        url: https://www.sciencedirect.com/science/article/pii/S095070512600674X
   - institution: American International University-Bangladesh (AIUB)
     location: Dhaka, Bangladesh
     role: Lead Researcher

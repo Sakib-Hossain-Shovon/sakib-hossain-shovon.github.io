@@ -33,19 +33,6 @@
           {% if entry.research %}
             <p class="academic-timeline-detail">{{ entry.research | escape }}</p>
           {% endif %}
-          {% if entry.topics %}
-            <ul class="academic-timeline-topics">
-              {% for topic in entry.topics %}
-                <li>
-                  {% if topic.url -%}
-                    <a href="{{ topic.url }}">{{ topic.name | escape }}</a>
-                  {%- else -%}
-                    {{- topic | escape -}}
-                  {%- endif %}
-                </li>
-              {% endfor %}
-            </ul>
-          {% endif %}
           {% if entry.project %}
             <p class="academic-timeline-detail">
               Project: <a href="{{ entry.project.url | relative_url }}">{{ entry.project.name | escape }}</a>
