@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">Matrix log normalization visualization</title>
+  <desc id="desc">A covariance matrix transforms into a normalized matrix through a smooth polynomial curve.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#112d49"/>
+      <stop offset="1" stop-color="#1c5c80"/>
+    </linearGradient>
+    <linearGradient id="cell" x2="1" y2="1">
+      <stop stop-color="#4d91b7"/>
+      <stop offset="1" stop-color="#a3d3df"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#background)"/>
+  <g fill="none" stroke="#a1ccdc" stroke-opacity=".22">
+    <path d="M0 90h800M0 180h800M0 270h800M0 360h800M100 0v450M200 0v450M300 0v450M400 0v450M500 0v450M600 0v450M700 0v450"/>
+  </g>
+  <g transform="translate(105 118)" stroke="#d4edf5" stroke-width="2">
+    <rect width="200" height="200" rx="10" fill="#163e5c"/>
+    <g fill="url(#cell)">
+      <path d="M16 16h48v48H16zM76 16h48v48H76zM136 16h48v48h-48zM16 76h48v48H16zM76 76h48v48H76zM136 76h48v48h-48zM16 136h48v48H16zM76 136h48v48H76zM136 136h48v48h-48z"/>
+    </g>
+    <path d="M16 16h48v48H16zM76 76h48v48H76zM136 136h48v48h-48z" fill="#e1f5f7"/>
+    <path d="M76 16h48v48H76zM136 76h48v48h-48zM16 136h48v48H16z" fill="#3b789f"/>
+  </g>
+  <g fill="none" stroke="#9bdce7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M329 218h139m-23-21 23 21-23 21"/>
+    <path d="M346 175c18-54 35-54 54 0s35 54 54 0" stroke-width="3" opacity=".8"/>
+  </g>
+  <g transform="translate(495 118)" stroke="#d4edf5" stroke-width="2">
+    <rect width="200" height="200" rx="10" fill="#163e5c"/>
+    <g fill="#80bdd0">
+      <path d="M16 16h48v48H16zM76 16h48v48H76zM136 16h48v48h-48zM16 76h48v48H16zM76 76h48v48H76zM136 76h48v48h-48zM16 136h48v48H16zM76 136h48v48H76zM136 136h48v48h-48z"/>
+    </g>
+    <path d="M16 16h48v48H16zM76 76h48v48H76zM136 136h48v48h-48z" fill="#d8f3ef"/>
+    <path d="M76 16h48v48H76zM136 76h48v48h-48zM16 136h48v48H16z" fill="#4d9fb3"/>
+  </g>
+  <g fill="#c4e4ed" opacity=".8"><circle cx="400" cy="340" r="5"/><circle cx="380" cy="340" r="3"/><circle cx="420" cy="340" r="3"/></g>
+</svg>

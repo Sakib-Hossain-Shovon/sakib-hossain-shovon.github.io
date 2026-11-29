@@ -132,6 +132,24 @@ $max-content-width: {{ site.max_width }};
   .home-news table { margin-bottom: 0; }
   .home-news th { color: var(--global-text-color-light); font-size: .82rem; font-weight: 600; white-space: nowrap; }
   .home-publications .publications { margin-top: 1.25rem; }
+  .home-publications .publications ol.bibliography > li > .row {
+    align-items: start;
+    display: grid;
+    gap: 1.4rem;
+    grid-template-columns: 14rem minmax(0, 1fr);
+    margin: 0;
+  }
+  .home-publications .publications ol.bibliography > li > .row > .abbr,
+  .home-publications .publications ol.bibliography > li > .row > [id] { flex: none; max-width: none; padding: 0; width: 100%; }
+  .home-publications .publications .abbr figure { margin: 0; width: 100%; }
+  .home-publications .publications .preview { aspect-ratio: 16 / 9; display: block; height: auto; object-fit: cover; width: 100%; }
+  .home-publications .publications .title { font-size: 1.08rem; font-style: italic; font-weight: 700; line-height: 1.45; }
+  .home-publications .publications .author + .periodical { color: var(--global-theme-color); font-weight: 700; }
+  .home-publications .publications .links { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .7rem; }
+  .home-publications .publication-action { background: var(--global-theme-color); border-radius: .3rem; color: var(--global-hover-text-color); display: inline-flex; font-size: .88rem; font-weight: 700; padding: .55rem .85rem; text-decoration: none; }
+  .home-publications .publication-action.paper { background: #176b84; color: #fff; }
+  .home-publications .publication-action:hover { color: #fff; filter: brightness(.85); text-decoration: none; }
+  .home-publications .publication-action:focus-visible { outline: 2px solid var(--global-text-color); outline-offset: 3px; }
   .conducted-projects .compact-project-card { align-items: stretch; display: grid; grid-template-columns: 142px 1fr; }
   .conducted-projects .project-thumb { align-items: center; background: color-mix(in srgb, var(--global-theme-color) 6%, var(--global-card-bg-color)); display: flex; padding: 1rem; }
   .conducted-projects .project-thumb figure { margin: 0; width: 100%; }
@@ -205,6 +223,11 @@ $max-content-width: {{ site.max_width }};
   .gallery-grid { grid-template-columns: 1fr; }
   .gallery-more { align-items: flex-start; flex-wrap: wrap; }
   .gallery-more .hero-button:first-of-type { margin-left: 0; }
+}
+
+@media (max-width: 575.98px) {
+  .research-home .home-publications .publications ol.bibliography > li > .row { grid-template-columns: minmax(0, 1fr); }
+  .research-home .home-publications .publications .abbr { max-width: 22rem; }
 }
 
 @media (max-width: 420px) {
