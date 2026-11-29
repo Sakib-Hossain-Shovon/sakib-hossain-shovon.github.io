@@ -101,6 +101,9 @@ $max-content-width: {{ site.max_width }};
     span { color: var(--timeline-secondary-color); font-size: .9rem; }
   }
   .academic-timeline-role { margin: .2rem 0 0; }
+  .academic-timeline-institution h3 a { color: inherit; }
+  .academic-timeline-topics { color: var(--timeline-secondary-color); font-size: .9rem; margin: .25rem 0 0; padding-left: 1.25rem; }
+  .academic-timeline-topics li + li { margin-top: .15rem; }
   .academic-timeline-detail, .academic-timeline-dates { color: var(--timeline-secondary-color); font-size: .9rem; }
   .academic-timeline-detail {
     margin: .2rem 0 0;

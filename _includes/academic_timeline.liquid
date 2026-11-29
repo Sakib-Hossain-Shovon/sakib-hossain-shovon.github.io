@@ -6,19 +6,29 @@
         <img class="academic-timeline-logo" src="{{ entry.logo | prepend: '/assets/img/institutions/' | relative_url }}" alt="" width="84" height="84" loading="lazy">
         <div class="academic-timeline-copy">
           <div class="academic-timeline-institution">
-            <h3>{{ entry.institution | escape }}</h3>
-            <span>{{ entry.location | escape }}</span>
+            <h3>
+              {% if entry.institution_url %}<a href="{{ entry.institution_url }}">{% endif %}{{ entry.institution | escape }}{% if entry.institution_url %}</a>{% endif %}
+            </h3>
+            {% if entry.location %}<span>{{ entry.location | escape }}</span>{% endif %}
           </div>
-          <p class="academic-timeline-role">{{ entry.role | escape }}</p>
+          {% if entry.role %}<p class="academic-timeline-role">{{ entry.role | escape }}</p>{% endif %}
           {% if entry.advisor %}
             <p class="academic-timeline-detail">Advisor: <a href="{{ entry.advisor.url }}">{{ entry.advisor.name | escape }}</a></p>
+          {% endif %}
+          {% if entry.thesis %}
+            <p class="academic-timeline-detail">Thesis: {{ entry.thesis | escape }}</p>
           {% endif %}
           {% if entry.research %}
             <p class="academic-timeline-detail">{{ entry.research | escape }}</p>
           {% endif %}
+          {% if entry.topics %}
+            <ul class="academic-timeline-topics">
+              {% for topic in entry.topics %}<li>{{ topic | escape }}</li>{% endfor %}
+            </ul>
+          {% endif %}
           {% if entry.project %}
             <p class="academic-timeline-detail">
-              KAIST collaboration: <a href="{{ entry.project.url | relative_url }}">{{ entry.project.name | escape }}</a>
+              Project: <a href="{{ entry.project.url | relative_url }}">{{ entry.project.name | escape }}</a>
             </p>
           {% endif %}
         </div>

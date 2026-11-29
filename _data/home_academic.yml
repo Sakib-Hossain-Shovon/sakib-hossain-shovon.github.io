@@ -1,6 +1,6 @@
 education:
   - institution: KAIST
-    location: South Korea
+    location: Daejeon, South Korea
     role: M.S. in Artificial Intelligence
     dates: 2025 – Present
     logo: kaist.png
@@ -8,30 +8,55 @@ education:
       name: Prof. Jaesik Choi
       url: https://sail.kaist.ac.kr/en/members/jaesik
   - institution: American International University-Bangladesh (AIUB)
-    location: Bangladesh
+    location: Dhaka, Bangladesh
     role: B.Sc. in Computer Science and Engineering
+    dates: 2019 – 2023
     logo: aiub.svg
 
 research_experience:
+  - institution: Google Research
+    institution_url: https://research.google/
+    location: Washington, USA
+    dates: Nov 1 – Present
+    logo: google.png
+    advisor:
+      name: Yale Song
+      url: https://research.google/people/yalesong/
   - institution: Statistical Artificial Intelligence Lab (SAIL), KAIST
-    location: South Korea
+    location: Daejeon, South Korea
     role: Graduate Researcher
     dates: 2025 – Present
     logo: sail.png
     advisor: *jaesik_choi
-    research: Generative AI, visual intelligence, interpretability, and foundation models.
+    thesis: 'SPECTRA: Source-Preserving Editing with Cross-Scale Transform and Representation Adaptation'
     project:
       name: SDM Manufacturing Foundation Model Project
       url: /projects/sdm-manufacturing-foundation-model/
+  - institution: KAIST Visual AI Group
+    institution_url: https://visualai.kaist.ac.kr/
+    location: Daejeon, South Korea
+    dates: May – Present
+    logo: kaist.png
+    advisor:
+      name: Prof. Minhyuk Sung
+      url: https://mhsung.github.io/
+    topics:
+      - 'I-SplineFlow: Learning Monotone Stochastic Interpolant Schedulers with I-Splines'
+      - Target-Consistent Action Guidance via Semi-Unbalanced Optimal Transport for Drifting World Models
+  - institution: University of Cambridge
+    location: Cambridge, United Kingdom
+    dates: May – Present
+    logo: cambridge.png
+    advisor:
+      name: Prof. Pietro Liò
+      url: https://www.cst.cam.ac.uk/people/pl219
+    topics:
+      - Orthogonal Polynomial Approximation for Matrix Log Normalization in Global Covariance Pooling
   - institution: The University of Queensland
-    location: Australia
-    role: Researcher / Research Collaborator
+    location: Brisbane, Australia
+    role: Remote Researcher
     dates: 2024 – Present
     logo: uq.png
-    research: Research collaborations in artificial intelligence and machine learning.
-  - institution: Qatar University
-    location: Qatar
-    role: Research Assistant / Research Collaborator
-    dates: '2024'
-    logo: qatar.png
-    research: Contributed to research projects in artificial intelligence and machine learning.
+    advisor:
+      name: Dr. Mohammad Ali Moni
+      url: https://about.uq.edu.au/experts/32270
