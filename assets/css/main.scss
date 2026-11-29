@@ -152,6 +152,8 @@ $max-content-width: {{ site.max_width }};
   .home-publications .publication-action.paper { background: #176b84; color: #fff; }
   .home-publications .publication-action:hover { color: #fff; filter: brightness(.85); text-decoration: none; }
   .home-publications .publication-action:focus-visible { outline: 2px solid var(--global-text-color); outline-offset: 3px; }
+  .home-publications .publication-more-row { display: flex; justify-content: center; margin-top: 2rem; }
+  .home-publications .publication-more { align-items: center; gap: .45rem; min-width: 7rem; justify-content: center; }
   .conducted-projects .compact-project-card { align-items: stretch; display: grid; grid-template-columns: 142px 1fr; }
   .conducted-projects .project-thumb { align-items: center; background: color-mix(in srgb, var(--global-theme-color) 6%, var(--global-card-bg-color)); display: flex; padding: 1rem; }
   .conducted-projects .project-thumb figure { margin: 0; width: 100%; }
