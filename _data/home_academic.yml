@@ -44,6 +44,7 @@ research_experience:
       - 'I-SplineFlow: Learning Monotone Stochastic Interpolant Schedulers with I-Splines'
       - Target-Consistent Action Guidance via Semi-Unbalanced Optimal Transport for Drifting World Models
   - institution: University of Cambridge
+    institution_url: https://www.cam.ac.uk/
     location: Cambridge, United Kingdom
     dates: May – Present
     logo: cambridge.png
@@ -53,6 +54,7 @@ research_experience:
     topics:
       - Orthogonal Polynomial Approximation for Matrix Log Normalization in Global Covariance Pooling
   - institution: The University of Queensland
+    institution_url: https://www.uq.edu.au/
     location: Brisbane, Australia
     role: Remote Researcher
     dates: 2024 – Present
